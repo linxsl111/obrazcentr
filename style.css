@@ -1,0 +1,180 @@
+:root {
+  --fon: #F4F6FB;
+  --text: #16193F;
+  --akcent: #4F3FF0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--fon);
+  color: var(--text);
+  font-family: 'Manrope', sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 40px;
+  border-bottom: 1px solid #DCE0F0;
+}
+
+.logo {
+  font-family: 'Unbounded', sans-serif;
+  font-weight: 700;
+}
+
+nav a {
+  text-decoration: none;
+  color: inherit;
+  margin-left: 20px;
+  font-weight: 700;
+}
+
+nav a:hover {
+  color: var(--akcent);
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.hero h1 {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 44px;
+  line-height: 1.15;
+  margin: 0 0 20px;
+}
+
+.hero p {
+  font-size: 19px;
+  max-width: 46ch;
+  margin-bottom: 28px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--akcent);
+  color: #fff;
+  padding: 14px 24px;
+  border-radius: 14px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.btn:hover {
+  background: #3b2dd0;
+}
+
+footer {
+  text-align: center;
+  padding: 24px;
+  border-top: 1px solid #DCE0F0;
+  font-size: 14px;
+}
+nav a.active {
+  color: var(--akcent);
+  border-bottom: 3px solid var(--akcent);
+}
+
+h2 {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 34px;
+  margin: 0 0 12px;
+}
+
+h3 {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 19px;
+  margin: 32px 0 12px;
+}
+
+.lead {
+  max-width: 60ch;
+  margin-bottom: 24px;
+}
+
+.values {
+  padding-left: 20px;
+}
+
+.values li {
+  margin-bottom: 10px;
+}
+
+.steps {
+  padding-left: 20px;
+}
+
+.steps li {
+  margin-bottom: 10px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #DCE0F0;
+  border-top: 6px solid var(--akcent);
+  border-radius: 18px;
+  padding: 22px;
+}
+
+.card h3 {
+  margin: 6px 0 12px;
+}
+
+.card p {
+  margin: 0 0 8px;
+}
+
+.card .total {
+  font-family: 'Unbounded', sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  margin-top: 14px;
+}
+
+.c1 { border-top-color: #4F3FF0; }
+.c2 { border-top-color: #E0A800; }
+.c3 { border-top-color: #12A27D; }
+
+.contacts {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 28px;
+}
+
+.contacts li {
+  background: #fff;
+  border: 1px solid #DCE0F0;
+  border-radius: 16px;
+  padding: 14px 20px;
+  margin-bottom: 12px;
+}
+
+.contacts b {
+  display: block;
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.btn-alt {
+  background: transparent;
+  color: var(--text);
+  border: 2px solid #DCE0F0;
+  margin-left: 8px;
+}
