@@ -178,3 +178,103 @@ h3 {
   border: 2px solid #DCE0F0;
   margin-left: 8px;
 }
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  height: 40px;
+}
+/* Цвета логотипа */
+:root {
+  --akcent: #FFDD2D;
+}
+
+header {
+  background: #202020;
+  border-bottom: none;
+}
+
+.logo {
+  color: #FFDD2D;
+}
+
+nav a {
+  color: #fff;
+}
+
+nav a:hover,
+nav a.active {
+  color: #FFDD2D;
+}
+
+nav a.active {
+  border-bottom-color: #FFDD2D;
+}
+
+.btn {
+  color: #202020;
+}
+
+.btn:hover {
+  background: #FFC800;
+}
+
+.c1 {
+  border-top-color: #202020;
+}
+
+/* Главный блок с логотипом */
+.hero {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 24px;
+  align-items: center;
+  background: #202020;
+  color: #fff;
+  border-radius: 24px;
+  padding: 40px;
+}
+
+.hero h1 {
+  color: #FFDD2D;
+}
+
+.hero img {
+  width: 100%;
+  max-width: 360px;
+  justify-self: center;
+  border-radius: 16px;
+}
+
+@media (max-width: 700px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 24px;
+  }
+}
+.banners {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.banners img,
+.gifbox img {
+  width: 100%;
+  display: block;
+  border-radius: 18px;
+}
+
+.gifbox {
+  margin-top: 16px;
+}
+
+@media (max-width: 700px) {
+  .banners {
+    grid-template-columns: 1fr;
+  }
+}
